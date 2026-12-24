@@ -1,0 +1,6 @@
+{
+  "name": "Listening Flashcard",
+  "description": "Game edukasi interaktif berbahasa Indonesia untuk melatih fokus mendengar, pemahaman posisi, urutan cerita pendek, dan logika anak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

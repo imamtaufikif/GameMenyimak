@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Listening Flashcard</string>
+    <string name="tagline">Dengar, Pahami, dan Jawab dengan Ceria!</string>
+    <string name="tts_fallback_notice">Suara otomatis tidak tersedia di perangkat ini. Teks soal ditampilkan otomatis agar tetap mudah dimainkan.</string>
+    <string name="parent_gate_title">Area Orang Tua</string>
+    <string name="parent_gate_subtitle">Jawab hitungan sederhana ini untuk membuka pengaturan bank soal.</string>
+</resources>
